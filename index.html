@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand Block Breaker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="stage" aria-label="Hand Block Breaker game">
+        <canvas id="gameCanvas"></canvas>
+        <video id="cameraPreview" class="camera-preview" autoplay playsinline muted></video>
+
+        <div class="hud">
+          <div>
+            <span class="label">SCORE</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">BEST</span>
+            <strong id="bestScore">0</strong>
+          </div>
+          <button id="restartButton" type="button" title="Restart">↻</button>
+        </div>
+
+        <div id="startPanel" class="overlay">
+          <h1>Hand Block Breaker</h1>
+          <p>마우스나 손가락 터치로 떨어지는 블럭을 깨세요.</p>
+          <button id="startButton" type="button">시작</button>
+          <small>시작하면 오른쪽 아래에 카메라 화면이 표시됩니다.</small>
+        </div>
+
+        <div id="status" class="status" role="status">준비 중</div>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
